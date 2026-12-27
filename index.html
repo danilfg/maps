@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Офлайн-слои велоинфраструктуры Москвы и Московской области для Organic Maps и OsmAnd.">
+<meta name="description" content="Офлайн-слои велоинфраструктуры, экотроп и туалетов Москвы и Московской области для Organic Maps и OsmAnd.">
 <title>Maps — офлайн-слои</title>
 <style>
 :root{color-scheme:light;--bg:#f4f6f2;--paper:#fff;--ink:#172b24;--muted:#52645d;--line:#dce4dc;--green:#176d49;--dark:#163c2a;--blue:#2768a4;--orange:#ce670d;--radius:18px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--green);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid #e6a23c;outline-offset:3px}.wrap{max-width:1080px;margin:auto;padding:0 24px}header{padding:18px 0;border-bottom:1px solid var(--line);background:var(--paper)}nav{display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:800;letter-spacing:-.04em;font-size:23px;text-decoration:none;color:var(--ink)}.controls{display:flex;align-items:center;gap:12px}.lang{display:flex;gap:2px;background:#e7eee8;padding:3px;border-radius:10px}.lang button{border:0;background:transparent;color:var(--ink);padding:6px 12px;border-radius:7px;cursor:pointer;font:inherit;font-weight:650;font-size:13px}.lang button[aria-pressed=true]{background:white;box-shadow:0 1px 5px #1a402019}.repo{font-size:14px;text-decoration:none;font-weight:650}.intro{padding:52px 0 34px;max-width:760px}h1{font-size:clamp(35px,6.6vw,66px);letter-spacing:-.055em;line-height:1.04;margin:0 0 17px}h2{font-size:25px;line-height:1.15;letter-spacing:-.035em;margin:0 0 18px}h3{font-size:20px;letter-spacing:-.025em;margin:0 0 8px}p{margin:0 0 14px}.lead{font-size:19px;color:var(--muted);max-width:650px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;min-width:0}.downloadcard{display:flex;flex-direction:column;position:relative;overflow:hidden}.downloadcard:before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--green)}.metadata{display:flex;flex-wrap:wrap;gap:6px 15px;color:var(--muted);font-size:14px;margin:12px 0 16px}.number{font-size:34px;line-height:1.1;font-weight:760;letter-spacing:-.05em}.download{display:inline-flex;align-items:center;justify-content:center;align-self:stretch;border-radius:10px;padding:13px 15px;background:var(--green);color:white;text-decoration:none;font-weight:700;gap:8px;margin-top:auto}.download:hover{background:#115338}.legend{display:flex;gap:12px 23px;flex-wrap:wrap;padding:16px 0 0;color:var(--muted);font-size:14px}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px}.green{background:#29a338}.blue{background:#1877ee}.orange{background:#ff8b00}section{margin:37px 0}.notice{font-size:14px;color:var(--muted);margin:17px 0 0}.steps{padding-left:22px;margin:9px 0 0}.steps li{padding-left:2px;margin:7px 0}.platform{color:var(--green);font-size:13px;font-weight:700;margin-bottom:5px}.links{padding-left:19px;margin:8px 0 0}.links li{margin:5px 0}.shelter{background:#fffaf0;border-color:#e7d8b8}.footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--muted);font-size:14px}.footer a{color:var(--muted)}[hidden]{display:none!important}@media(max-width:640px){.wrap{padding:0 16px}.grid{grid-template-columns:1fr}.intro{padding:35px 0 24px}.card{padding:19px}.controls{gap:7px}.repo{font-size:13px}section{margin:29px 0}.lead{font-size:17px}}
@@ -14,7 +14,7 @@
 <main class="wrap">
 <div class="intro">
 <h1 data-lang="ru">Карты, которые работают офлайн.</h1><h1 data-lang="en" hidden>Maps that work offline.</h1>
-<p class="lead" data-lang="ru">Скачивайте дополнительные слои велоинфраструктуры и открывайте их в Organic Maps или OsmAnd.</p><p class="lead" data-lang="en" hidden>Download cycling infrastructure overlays and open them in Organic Maps or OsmAnd.</p>
+<p class="lead" data-lang="ru">Скачивайте велодорожки, экотропы и общественные туалеты для Organic Maps и OsmAnd.</p><p class="lead" data-lang="en" hidden>Download cycleways, nature trails and public toilets for Organic Maps and OsmAnd.</p>
 </div>
 <section aria-labelledby="dlheading">
 <h2 id="dlheading" data-lang="ru">Велодорожки</h2><h2 data-lang="en" hidden>Cycling infrastructure</h2>
@@ -35,6 +35,39 @@
 <div class="legend"><span><i class="dot green"></i><span data-lang="ru">Выделенные</span><span data-lang="en" hidden>Dedicated</span></span><span><i class="dot blue"></i><span data-lang="ru">Велополосы</span><span data-lang="en" hidden>Cycle lanes</span></span><span><i class="dot orange"></i><span data-lang="ru">Совмещённые</span><span data-lang="en" hidden>Shared</span></span></div>
 <p class="notice" data-lang="ru">Импортированные линии не меняют алгоритм маршрутизации. Данные могут быть неполными; велополосы могут идти по оси дороги.</p><p class="notice" data-lang="en" hidden>Imported overlays do not change routing. Data may be incomplete; cycle lanes may follow the road centerline.</p>
 </section>
+<section><h2 data-lang="ru">Экотропы</h2><h2 data-lang="en" hidden>Nature trails</h2>
+<div class="grid">
+<article class="card downloadcard">
+<h3 data-lang="ru">Москва</h3><h3 data-lang="en" hidden>Moscow</h3>
+<p data-lang="ru">12.0 км линий</p><p data-lang="en" hidden>12.0 km of lines</p>
+<div class="number">68</div><div class="metadata"><span data-lang="ru">линий · 8 КБ</span><span data-lang="en" hidden>lines · 8 KB</span><span>2026-12-27</span></div>
+<a class="download" href="eco-trails/Moscow_Eco_Trails.kmz" download><span aria-hidden="true">↓</span><span data-lang="ru">Скачать KMZ</span><span data-lang="en" hidden>Download KMZ</span></a>
+</article>
+<article class="card downloadcard">
+<h3 data-lang="ru">Московская область</h3><h3 data-lang="en" hidden>Moscow Oblast</h3>
+<p data-lang="ru">21.7 км линий</p><p data-lang="en" hidden>21.7 km of lines</p>
+<div class="number">64</div><div class="metadata"><span data-lang="ru">линий · 11 КБ</span><span data-lang="en" hidden>lines · 11 KB</span><span>2026-12-27</span></div>
+<a class="download" href="eco-trails/Moscow_Oblast_Eco_Trails.kmz" download><span aria-hidden="true">↓</span><span data-lang="ru">Скачать KMZ</span><span data-lang="en" hidden>Download KMZ</span></a>
+</article>
+</div>
+<div class="legend"><span><i class="dot green"></i><span data-lang="ru">Дорожки</span><span data-lang="en" hidden>Paths</span></span><span><i class="dot orange"></i><span data-lang="ru">Лестницы</span><span data-lang="en" hidden>Stairs</span></span><span><i class="dot blue"></i><span data-lang="ru">Дороги</span><span data-lang="en" hidden>Road sections</span></span></div>
+<p class="notice" data-lang="ru">Линии — фрагменты, а не число полных маршрутов. Лестницы и участки дорог отмечены отдельно; пропуски не соединены. Пешие тропы, доступность не гарантируется.</p><p class="notice" data-lang="en" hidden>Lines represent sections, not complete routes. Stairs and road sections are marked separately; gaps are not bridged. Walking trails; accessibility is not guaranteed.</p></section>
+<section><h2 data-lang="ru">Общественные туалеты</h2><h2 data-lang="en" hidden>Public toilets</h2>
+<div class="grid">
+<article class="card downloadcard">
+<h3 data-lang="ru">Москва</h3><h3 data-lang="en" hidden>Moscow</h3>
+<p data-lang="ru">682 бесплатных по OSM</p><p data-lang="en" hidden>682 tagged free</p>
+<div class="number">1 831</div><div class="metadata"><span data-lang="ru">точек · 47 КБ</span><span data-lang="en" hidden>pins · 47 KB</span><span>2026-12-27</span></div>
+<a class="download" href="toilets/Moscow_Public_Toilets.kmz" download><span aria-hidden="true">↓</span><span data-lang="ru">Скачать KMZ</span><span data-lang="en" hidden>Download KMZ</span></a>
+</article>
+<article class="card downloadcard">
+<h3 data-lang="ru">Московская область</h3><h3 data-lang="en" hidden>Moscow Oblast</h3>
+<p data-lang="ru">301 бесплатных по OSM</p><p data-lang="en" hidden>301 tagged free</p>
+<div class="number">1 090</div><div class="metadata"><span data-lang="ru">точек · 29 КБ</span><span data-lang="en" hidden>pins · 29 KB</span><span>2026-12-27</span></div>
+<a class="download" href="toilets/Moscow_Oblast_Public_Toilets.kmz" download><span aria-hidden="true">↓</span><span data-lang="ru">Скачать KMZ</span><span data-lang="en" hidden>Download KMZ</span></a>
+</article>
+</div>
+<p class="notice" data-lang="ru">Включены точки с неизвестным доступом: открытость не подтверждена. Платность, доступность для колясок и часы работы — если указаны в OSM.</p><p class="notice" data-lang="en" hidden>Unspecified access is included but unverified. Fee, wheelchair access and hours are shown when mapped.</p></section>
 <section>
 <h2 data-lang="ru">Как установить</h2><h2 data-lang="en" hidden>How to import</h2>
 <div class="grid">

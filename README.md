@@ -16,6 +16,22 @@ Free downloadable map overlays for Organic Maps and OsmAnd on iOS and Android.
 
 Зелёный — выделенные велодорожки, синий — велополосы, оранжевый — совмещённые дорожки/полосы. Это участки из OpenStreetMap, а не количество отдельных маршрутов. Данные могут быть неполными; спорные или устаревшие обозначения возможны. Геометрия велополос может совпадать с осью автомобильной дороги. Импортированные слои **не меняют алгоритм построения маршрута**, но позволяют увидеть инфраструктуру на карте.
 
+### Экотропы и общественные туалеты
+
+Данные OpenStreetMap от 27.12.2026.
+
+| Слой | Москва | Московская область |
+|---|---|---|
+| Экотропы | [68 линий](https://github.com/danilfg/maps/raw/refs/heads/main/eco-trails/Moscow_Eco_Trails.kmz) | [64 линий](https://github.com/danilfg/maps/raw/refs/heads/main/eco-trails/Moscow_Oblast_Eco_Trails.kmz) |
+| Общественные туалеты | [1 831 точек](https://github.com/danilfg/maps/raw/refs/heads/main/toilets/Moscow_Public_Toilets.kmz) | [1 090 точек](https://github.com/danilfg/maps/raw/refs/heads/main/toilets/Moscow_Oblast_Public_Toilets.kmz) |
+
+
+**Экотропы:** 7 размеченных природных/образовательных маршрутов OSM и дополнительные именованные фрагменты. Числа в таблице — линии, не отдельные полные маршруты. Зелёный — дорожка, оранжевый — лестница, синий — участок автомобильной дороги. Разрывы не соединены. Экотропы пешие; разрешение на велосипед, шлагбаумы, уклоны, доступность, плата и сезонные ограничения не проверены.
+
+**Туалеты:** отмечены платность, часы работы и доступность для колясок, если известны OSM. 983 имеют `fee=no` (бесплатно); неизвестная платность не считается бесплатной. Исключены явно частные, закрытые для доступа, клиентские и пропускные объекты. Если доступ не указан, открытость не подтверждена. Координата полигона — центр, а не обязательно вход.
+
+[Источники и методика](eco-trails/README.md) · [Описание туалетов](toilets/README.md).
+
 ### Organic Maps (iPhone / iPad)
 
 1. Установите [Organic Maps](https://organicmaps.app/) и загрузите офлайн-карту необходимого региона.
@@ -49,7 +65,7 @@ Organic Maps также доступен на Android: [официальная �
 
 ### Лицензия
 
-Данные велоинфраструктуры: © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Авторство и условия](https://www.openstreetmap.org/copyright). Подробнее: [DATA_LICENSE.md](DATA_LICENSE.md). Код репозитория — [MIT](LICENSE). Репозиторий не связан с Organic Maps, OsmAnd или МЧС.
+Данные велоинфраструктуры, экотроп и туалетов: © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Авторство и условия](https://www.openstreetmap.org/copyright). Подробнее: [DATA_LICENSE.md](DATA_LICENSE.md). Код репозитория — [MIT](LICENSE). Репозиторий не связан с Organic Maps, OsmAnd или МЧС.
 
 ---
 
@@ -63,6 +79,22 @@ Organic Maps также доступен на Android: [официальная �
 | Moscow Oblast | 1,251 | 2026-12-26 | [Download KMZ](https://github.com/danilfg/maps/raw/refs/heads/main/cycling/Moscow_Oblast_Cycling.kmz) |
 
 Green: dedicated cycleways; blue: cycle lanes; orange: shared paths/lanes. Counts are OSM segments, not distinct routes. Data may be incomplete or out of date; lanes tagged on a road may follow its centerline. Imported overlays do **not** change the routing engine.
+
+### Nature trails and public toilets
+
+OpenStreetMap snapshot: 2026-12-27.
+
+| Layer | Moscow | Moscow Oblast |
+|---|---|---|
+| Nature trails | [68 lines](https://github.com/danilfg/maps/raw/refs/heads/main/eco-trails/Moscow_Eco_Trails.kmz) | [64 lines](https://github.com/danilfg/maps/raw/refs/heads/main/eco-trails/Moscow_Oblast_Eco_Trails.kmz) |
+| Public toilets | [1,831 pins](https://github.com/danilfg/maps/raw/refs/heads/main/toilets/Moscow_Public_Toilets.kmz) | [1,090 pins](https://github.com/danilfg/maps/raw/refs/heads/main/toilets/Moscow_Oblast_Public_Toilets.kmz) |
+
+
+**Nature trails:** seven mapped nature/educational route relations and additional named sections. Counts are individual lines, not complete trails. Green: paths; orange: steps; blue: road sections. Gaps are not bridged. These are walking trails, not guaranteed bicycle or wheelchair routes; check access, slopes, and seasonal restrictions.
+
+**Toilets:** fee, hours and wheelchair accessibility where mapped. 983 have `fee=no`. Unknown fee is not free. Explicitly private, prohibited, customer-only and permit-only access is excluded; untagged access is unverified. Polygon coordinates indicate centers, not necessarily entrances.
+
+[Methods and sources](eco-trails/README.md) · [Toilet overlay details](toilets/README.md).
 
 ### Organic Maps on iOS
 
@@ -96,7 +128,7 @@ Green: dedicated cycleways; blue: cycle lanes; orange: shared paths/lanes. Count
 
 ### License
 
-Cycling data: © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Attribution and license](https://www.openstreetmap.org/copyright); see [DATA_LICENSE.md](DATA_LICENSE.md). Repository code: [MIT](LICENSE). Not affiliated with Organic Maps, OsmAnd or emergency authorities.
+Cycling, nature trail and toilet data: © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Attribution and license](https://www.openstreetmap.org/copyright); see [DATA_LICENSE.md](DATA_LICENSE.md). Repository code: [MIT](LICENSE). Not affiliated with Organic Maps, OsmAnd or emergency authorities.
 
 ### Reproduce the cycling export
 
